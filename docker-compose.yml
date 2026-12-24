@@ -30,7 +30,7 @@ services:
       - 'traefik.http.routers.aws-dyndns-php.tls=true'
 
   traefik:
-    image: traefik:v3.7@sha256:eb328e2c806c53aafbbace6c451fa54d268961261a85452fcf0fb752a30c17be
+    image: traefik:v3.7@sha256:b6dce0b5902ca369f049d44a97f4932856472682764e2572f760694a9e61c968
     restart: unless-stopped
     command:
       - '--api.insecure=true'
